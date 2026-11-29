@@ -43,13 +43,6 @@ jobs:
           path: coverage.lcov
           if-no-files-found: error
 
-      - name: Upload coverage to Codecov
-        uses: codecov/codecov-action@v7
-        with:
-          files: coverage.lcov
-          fail_ci_if_error: true
-          use_oidc: true
-
   # Same tests on the other release platforms. Coverage, audit, lint, and
   # format stay in the Ubuntu job above.
   tests:
